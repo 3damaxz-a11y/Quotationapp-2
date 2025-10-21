@@ -1,8 +1,8 @@
 // lib/pages/settings_page.dart
 
-import 'package:flutter/material.dart';
+import 'package.flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
-import 'package:business_manager_app/pages/Business_Info_Page.dart';
+import 'business_info_page.dart';
 
 // ✅ Naya Import Path
 import 'setting/quotation_settings_page.dart';
